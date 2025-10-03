@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Barotrauma Modlister</title>
+        <style>
+            textarea {
+                width: 500px;
+                height: 600px;
+            }
+        </style>
+    </head>
+    <body>
+        <textarea id="input"></textarea>
+        <button onclick="convertModlist()">penis</button>
+        <script>
+            function convertModlist() {
+                let textlines = document.getElementById("input").value.split(/\r?\n/);
+                let newtext = '';
+                textlines.forEach((line, index) => {
+                    if(line.startsWith("<!--")) {
+                        newtext += line.slice(4, -3) + "\n";
+                    } else if(line.startsWith("\t")) {
+
+                    }
+                });
+                document.getElementById("input").value = newtext;
+            }
+        </script>
+    </body>
+</html>
